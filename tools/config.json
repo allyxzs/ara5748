@@ -1,0 +1,33 @@
+{
+ "n": 5748,
+ "name": "Personal Digital Libraries Guide",
+ "function": "Interactive personal digital libraries guide with educational guidance, myths and truths and FAQs",
+ "palette": "#ff70a6",
+ "layout": "letter",
+ "port": 57480,
+ "defaults": [
+  30.0,
+  7.5,
+  1.0,
+  10.0
+ ],
+ "result": [
+  22.5,
+  2.25,
+  17.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (personal digital library shelves)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 24 v72 M30 24 h14 v72 H30 M50 24 h14 v72 H50 M70 30 l12-4 18 68 -12 4 Z\" fill=\"none\" stroke=\"#ff70a6\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M20 102 h84\" stroke=\"#ff70a6\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
