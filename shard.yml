@@ -1,0 +1,10 @@
+name: ara5748
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Personal Digital Libraries Guide — Interactive personal digital libraries guide with educational guidance, myths and truths and FAQs (ARA 5748, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5748:
+    main: src/main.cr
